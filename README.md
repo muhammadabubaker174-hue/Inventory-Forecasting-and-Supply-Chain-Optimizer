@@ -22,7 +22,7 @@ finalproject/
 ├── Program.cs                  # Console UI and application entry point
 ├── appsettings.json            # Database connection string
 │
-└── yy.sql                      # Full SQL Server database script
+└── Inventory db.sql                      # Full SQL Server database script
 
 
 
